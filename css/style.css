@@ -163,7 +163,7 @@ h3 { font-size: 1.55rem; font-weight: 700; }
 .section__intro { color: var(--muted); max-width: 60ch; font-size: 1.08rem; }
 
 /* ---------- Service cards ---------- */
-.services { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 36px; }
+.services { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; margin-top: 36px; }
 .card {
   background: var(--panel); border: 1px solid var(--line);
   border-radius: var(--radius); overflow: hidden;
@@ -216,6 +216,11 @@ h3 { font-size: 1.55rem; font-weight: 700; }
   background: #000; border-radius: var(--radius); border: 1px solid var(--line); cursor: pointer;
 }
 .feature > .clip { max-width: 360px; justify-self: center; }
+.feature--flip { grid-template-columns: 0.9fr 1.1fr; }
+.feature--flip > .clip { order: -1; }
+.saw .feature__text .eyebrow { color: var(--green); }
+.saw .hero__cta { margin-top: 1.2em; }
+.gallery--saw { margin-top: clamp(32px, 5vw, 56px); }
 
 .subhead { margin: 56px 0 0; font-size: 1.7rem; }
 .more-work { margin-top: 28px; text-align: center; }
@@ -316,6 +321,7 @@ h3 { font-size: 1.55rem; font-weight: 700; }
 /* ---------- Responsive ---------- */
 @media (max-width: 900px) {
   .hero__inner, .feature, .about { grid-template-columns: 1fr; }
+  .feature--flip > .clip { order: 0; }
   .saw__inner { grid-template-columns: 1fr; }
   .saw__blade { width: 120px; }
   .hero__media { max-width: 520px; }
